@@ -76,3 +76,4 @@ Skills and help needed: mobile app development, OCR, and access to good open rec
 © 2026 BubbleBee1277. All rights reserved.
 
 The text, concept description and any code in this repository are protected by copyright. They may be read and discussed, but must not be copied, modified, redistributed or used commercially without prior written permission from the author.
+Use by the Building AI course (Reaktor / University of Helsinki) as described in the course terms is permitted.
